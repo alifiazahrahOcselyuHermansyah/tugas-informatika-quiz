@@ -1,0 +1,908 @@
+<svg width="2895px" height="1454px"
+ viewBox="0.00 0.00 2894.84 1454.30" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="graph0" class="graph" transform="scale(1.0 1.0) rotate(0.0) translate(4.0 1450.3)">
+<!-- id_efaf6ffe_562b_45b7_8c29_72e65527ebf4 -->
+<g id="id_efaf6ffe_562b_45b7_8c29_72e65527ebf4#Begin" class="node">
+<title>id_efaf6ffe_562b_45b7_8c29_72e65527ebf4</title>
+<g id="a_id_efaf6ffe_562b_45b7_8c29_72e65527ebf4#Begin"><a xlink:title="Begin">
+<ellipse fill="#8de4ff" stroke="#00799e" stroke-width="0.5" cx="2427.48" cy="-1431.9" rx="36" ry="14.4"/>
+<text text-anchor="middle" x="2427.48" y="-1427.62" font-family="Courier New" font-size="12.00" fill="#982b13">Begin</text>
+</a>
+</g>
+</g>
+<!-- id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3 -->
+<g id="id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3#Declare" class="node">
+<title>id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3</title>
+<g id="a_id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3#Declare"><a xlink:title="usia: Real">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2463.48,-1378.8 2391.48,-1378.8 2391.48,-1350 2463.48,-1350 2463.48,-1378.8"/>
+<text text-anchor="middle" x="2427.48" y="-1360.12" font-family="Courier New" font-size="12.00" fill="white">usia</text>
+</a>
+</g>
+</g>
+<!-- id_efaf6ffe_562b_45b7_8c29_72e65527ebf4&#45;&gt;id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3 -->
+<g id="id_efaf6ffe_562b_45b7_8c29_72e65527ebf4@fun&#45;main" class="edge">
+<title>id_efaf6ffe_562b_45b7_8c29_72e65527ebf4:s&#45;&gt;id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3:n</title>
+<g id="a_id_efaf6ffe_562b_45b7_8c29_72e65527ebf4@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1417.9C2427.48,-1417.9 2427.48,-1400.89 2427.48,-1389.19"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-1389.4 2427.48,-1381.4 2424.68,-1389.4 2430.28,-1389.4"/>
+</a>
+</g>
+</g>
+<!-- id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc -->
+<g id="id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc#Declare" class="node">
+<title>id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc</title>
+<g id="a_id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc#Declare"><a xlink:title="penghasilan: Real">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2478.24,-1311.3 2376.72,-1311.3 2376.72,-1282.5 2478.24,-1282.5 2478.24,-1311.3"/>
+<text text-anchor="middle" x="2427.48" y="-1292.62" font-family="Courier New" font-size="12.00" fill="white">penghasilan</text>
+</a>
+</g>
+</g>
+<!-- id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3&#45;&gt;id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc -->
+<g id="id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3@fun&#45;main" class="edge">
+<title>id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3:s&#45;&gt;id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc:n</title>
+<g id="a_id_b1ac1e51_3fbd_4fe8_8944_777ff4353be3@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1350.4C2427.48,-1350.4 2427.48,-1333.39 2427.48,-1321.69"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-1321.9 2427.48,-1313.9 2424.68,-1321.9 2430.28,-1321.9"/>
+</a>
+</g>
+</g>
+<!-- id_f2611993_1c3d_4955_a835_7ffcad5c2c50 -->
+<g id="id_f2611993_1c3d_4955_a835_7ffcad5c2c50#Declare" class="node">
+<title>id_f2611993_1c3d_4955_a835_7ffcad5c2c50</title>
+<g id="a_id_f2611993_1c3d_4955_a835_7ffcad5c2c50#Declare"><a xlink:title="jumlah_pinjaman: Real">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2494.08,-1243.8 2360.88,-1243.8 2360.88,-1215 2494.08,-1215 2494.08,-1243.8"/>
+<text text-anchor="middle" x="2427.48" y="-1225.12" font-family="Courier New" font-size="12.00" fill="white">jumlah_pinjaman</text>
+</a>
+</g>
+</g>
+<!-- id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc&#45;&gt;id_f2611993_1c3d_4955_a835_7ffcad5c2c50 -->
+<g id="id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc@fun&#45;main" class="edge">
+<title>id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc:s&#45;&gt;id_f2611993_1c3d_4955_a835_7ffcad5c2c50:n</title>
+<g id="a_id_6baa2e7b_ffcd_4dca_b595_a1ebcebdcfdc@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1282.9C2427.48,-1282.9 2427.48,-1265.89 2427.48,-1254.19"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-1254.4 2427.48,-1246.4 2424.68,-1254.4 2430.28,-1254.4"/>
+</a>
+</g>
+</g>
+<!-- id_57c154ad_7063_4723_901a_a90186e894d0 -->
+<g id="id_57c154ad_7063_4723_901a_a90186e894d0#Input" class="node">
+<title>id_57c154ad_7063_4723_901a_a90186e894d0</title>
+<g id="a_id_57c154ad_7063_4723_901a_a90186e894d0#Input"><a xlink:title="usia">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2406.46,-1147.5 2448.5,-1147.5 2463.48,-1176.3 2391.48,-1176.3 2406.46,-1147.5"/>
+<text text-anchor="middle" x="2427.48" y="-1157.62" font-family="Courier New" font-size="12.00" fill="white">usia</text>
+</a>
+</g>
+</g>
+<!-- id_f2611993_1c3d_4955_a835_7ffcad5c2c50&#45;&gt;id_57c154ad_7063_4723_901a_a90186e894d0 -->
+<g id="id_f2611993_1c3d_4955_a835_7ffcad5c2c50@fun&#45;main" class="edge">
+<title>id_f2611993_1c3d_4955_a835_7ffcad5c2c50:s&#45;&gt;id_57c154ad_7063_4723_901a_a90186e894d0:n</title>
+<g id="a_id_f2611993_1c3d_4955_a835_7ffcad5c2c50@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1215.4C2427.48,-1215.4 2427.48,-1198.39 2427.48,-1186.69"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-1186.9 2427.48,-1178.9 2424.68,-1186.9 2430.28,-1186.9"/>
+</a>
+</g>
+</g>
+<!-- id_6f2ae626_eb25_456b_a4db_18437d0e1939 -->
+<g id="id_6f2ae626_eb25_456b_a4db_18437d0e1939#Input" class="node">
+<title>id_6f2ae626_eb25_456b_a4db_18437d0e1939</title>
+<g id="a_id_6f2ae626_eb25_456b_a4db_18437d0e1939#Input"><a xlink:title="penghasilan">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2397.84,-1080 2457.12,-1080 2478.24,-1108.8 2376.72,-1108.8 2397.84,-1080"/>
+<text text-anchor="middle" x="2427.48" y="-1090.12" font-family="Courier New" font-size="12.00" fill="white">penghasilan</text>
+</a>
+</g>
+</g>
+<!-- id_57c154ad_7063_4723_901a_a90186e894d0&#45;&gt;id_6f2ae626_eb25_456b_a4db_18437d0e1939 -->
+<g id="id_57c154ad_7063_4723_901a_a90186e894d0@fun&#45;main" class="edge">
+<title>id_57c154ad_7063_4723_901a_a90186e894d0:s&#45;&gt;id_6f2ae626_eb25_456b_a4db_18437d0e1939:n</title>
+<g id="a_id_57c154ad_7063_4723_901a_a90186e894d0@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1147.9C2427.48,-1147.9 2427.48,-1130.89 2427.48,-1119.19"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-1119.4 2427.48,-1111.4 2424.68,-1119.4 2430.28,-1119.4"/>
+</a>
+</g>
+</g>
+<!-- id_12315724_3676_49c3_b4f5_61f4e6b6a24d -->
+<g id="id_12315724_3676_49c3_b4f5_61f4e6b6a24d#Input" class="node">
+<title>id_12315724_3676_49c3_b4f5_61f4e6b6a24d</title>
+<g id="a_id_12315724_3676_49c3_b4f5_61f4e6b6a24d#Input"><a xlink:title="jumlah_pinjaman">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2388.58,-1012.5 2466.38,-1012.5 2494.08,-1041.3 2360.88,-1041.3 2388.58,-1012.5"/>
+<text text-anchor="middle" x="2427.48" y="-1022.62" font-family="Courier New" font-size="12.00" fill="white">jumlah_pinjaman</text>
+</a>
+</g>
+</g>
+<!-- id_6f2ae626_eb25_456b_a4db_18437d0e1939&#45;&gt;id_12315724_3676_49c3_b4f5_61f4e6b6a24d -->
+<g id="id_6f2ae626_eb25_456b_a4db_18437d0e1939@fun&#45;main" class="edge">
+<title>id_6f2ae626_eb25_456b_a4db_18437d0e1939:s&#45;&gt;id_12315724_3676_49c3_b4f5_61f4e6b6a24d:n</title>
+<g id="a_id_6f2ae626_eb25_456b_a4db_18437d0e1939@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1080.4C2427.48,-1080.4 2427.48,-1063.39 2427.48,-1051.69"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-1051.9 2427.48,-1043.9 2424.68,-1051.9 2430.28,-1051.9"/>
+</a>
+</g>
+</g>
+<!-- id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_1e1f7d15_16f3_4765_9926_2dda9c549845#If" class="node">
+<title>id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845#If"><a xlink:title="usia &lt;17">
+<polygon fill="#ffd166" stroke="#8f6400" stroke-width="0.5" points="2427.48,-977.4 2377.8,-959.4 2427.48,-941.4 2477.16,-959.4 2427.48,-977.4"/>
+<text text-anchor="middle" x="2427.48" y="-955.12" font-family="Courier New" font-size="12.00">usia &lt;17</text>
+</a>
+</g>
+</g>
+<!-- id_12315724_3676_49c3_b4f5_61f4e6b6a24d&#45;&gt;id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_12315724_3676_49c3_b4f5_61f4e6b6a24d@fun&#45;main" class="edge">
+<title>id_12315724_3676_49c3_b4f5_61f4e6b6a24d:s&#45;&gt;id_1e1f7d15_16f3_4765_9926_2dda9c549845:n</title>
+<g id="a_id_12315724_3676_49c3_b4f5_61f4e6b6a24d@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-1012.9C2427.48,-1012.9 2427.48,-998.68 2427.48,-988.24"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-988.4 2427.48,-980.4 2424.68,-988.4 2430.28,-988.4"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="node9" class="node">
+<title>true_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="2697.48" cy="-959.4" rx="0" ry="0"/>
+</g>
+<!-- id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;true_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_d51de938_4bc3_4f88_a3e4_71b441429118" class="edge">
+<title>id_1e1f7d15_16f3_4765_9926_2dda9c549845:e&#45;&gt;true_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_d51de938_4bc3_4f88_a3e4_71b441429118"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2477.48,-959.4C2477.48,-959.4 2690.66,-959.4 2697.32,-959.4"/>
+</a>
+</g>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_d51de938_4bc3_4f88_a3e4_71b441429118&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="2489.48" y="-962.65" font-family="Courier New" font-size="10.00" fill="forestgreen">true</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="node10" class="node">
+<title>false_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1887.48" cy="-959.4" rx="0" ry="0"/>
+</g>
+<!-- id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;false_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_93d840ae_bb40_41a2_8db3_3560c93cb658" class="edge">
+<title>id_1e1f7d15_16f3_4765_9926_2dda9c549845:w&#45;&gt;false_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_93d840ae_bb40_41a2_8db3_3560c93cb658"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2377.48,-959.4C2377.48,-959.4 1895.11,-959.4 1887.57,-959.4"/>
+</a>
+</g>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_93d840ae_bb40_41a2_8db3_3560c93cb658&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="2362.48" y="-962.65" font-family="Courier New" font-size="10.00" fill="red">false</text>
+</a>
+</g>
+</g>
+<!-- id_3b08640d_2958_40dc_863c_a951a9637fb9 -->
+<g id="id_3b08640d_2958_40dc_863c_a951a9637fb9#Output" class="node">
+<title>id_3b08640d_2958_40dc_863c_a951a9637fb9</title>
+<g id="a_id_3b08640d_2958_40dc_863c_a951a9637fb9#Output"><a xlink:title="&quot;tidak memenuhi syarat pengajuan peminjaman&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2808.07,-906.3 2586.89,-906.3 2508.12,-877.5 2886.84,-877.5 2808.07,-906.3"/>
+<text text-anchor="middle" x="2697.48" y="-887.62" font-family="Courier New" font-size="12.00" fill="white">&quot;tidak memenuhi syarat pengajuan peminjaman&quot;</text>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;id_3b08640d_2958_40dc_863c_a951a9637fb9 -->
+<g id="id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_d51de938_4bc3_4f88_a3e4_71b441429118" class="edge">
+<title>true_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;id_3b08640d_2958_40dc_863c_a951a9637fb9:n</title>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_d51de938_4bc3_4f88_a3e4_71b441429118"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2697.48,-959.25C2697.48,-957.05 2697.48,-931.85 2697.48,-916.88"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2700.28,-916.9 2697.48,-908.9 2694.68,-916.9 2700.28,-916.9"/>
+</a>
+</g>
+</g>
+<!-- id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7#If" class="node">
+<title>id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7#If"><a xlink:title="penghasilan &lt;=0">
+<polygon fill="#ffd166" stroke="#8f6400" stroke-width="0.5" points="1887.48,-909.9 1810.08,-891.9 1887.48,-873.9 1964.88,-891.9 1887.48,-909.9"/>
+<text text-anchor="middle" x="1887.48" y="-887.62" font-family="Courier New" font-size="12.00">penghasilan &lt;=0</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_93d840ae_bb40_41a2_8db3_3560c93cb658" class="edge">
+<title>false_dummy_up_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7:n</title>
+<g id="a_id_1e1f7d15_16f3_4765_9926_2dda9c549845@id_93d840ae_bb40_41a2_8db3_3560c93cb658"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1887.48,-959.26C1887.48,-957.26 1887.48,-934.68 1887.48,-920.76"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1890.28,-920.9 1887.48,-912.9 1884.68,-920.9 1890.28,-920.9"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="node49" class="node">
+<title>true_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="2697.48" cy="-81.9" rx="0" ry="0"/>
+</g>
+<!-- id_3b08640d_2958_40dc_863c_a951a9637fb9&#45;&gt;true_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_3b08640d_2958_40dc_863c_a951a9637fb9@id_d51de938_4bc3_4f88_a3e4_71b441429118" class="edge">
+<title>id_3b08640d_2958_40dc_863c_a951a9637fb9:s&#45;&gt;true_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845:n</title>
+<g id="a_id_3b08640d_2958_40dc_863c_a951a9637fb9@id_d51de938_4bc3_4f88_a3e4_71b441429118"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2697.48,-877.9C2697.48,-877.9 2697.48,-81.9 2697.48,-81.9"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="node13" class="node">
+<title>true_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="2157.48" cy="-891.9" rx="0" ry="0"/>
+</g>
+<!-- id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;true_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8" class="edge">
+<title>id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7:e&#45;&gt;true_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1964.48,-891.9C1964.48,-891.9 2151.5,-891.9 2157.34,-891.9"/>
+</a>
+</g>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="1976.48" y="-895.15" font-family="Courier New" font-size="10.00" fill="forestgreen">true</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="node14" class="node">
+<title>false_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1257.48" cy="-891.9" rx="0" ry="0"/>
+</g>
+<!-- id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;false_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_8a81cd63_12df_48b5_bf68_0b830105fcd2" class="edge">
+<title>id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7:w&#45;&gt;false_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_8a81cd63_12df_48b5_bf68_0b830105fcd2"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1810.48,-891.9C1810.48,-891.9 1266.09,-891.9 1257.58,-891.9"/>
+</a>
+</g>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_8a81cd63_12df_48b5_bf68_0b830105fcd2&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="1795.48" y="-895.15" font-family="Courier New" font-size="10.00" fill="red">false</text>
+</a>
+</g>
+</g>
+<!-- id_36dcd32b_85d8_4dce_992a_63803b442118 -->
+<g id="id_36dcd32b_85d8_4dce_992a_63803b442118#Output" class="node">
+<title>id_36dcd32b_85d8_4dce_992a_63803b442118</title>
+<g id="a_id_36dcd32b_85d8_4dce_992a_63803b442118#Output"><a xlink:title="&quot;tidak &#160;memenuhi syarat pengajuan peninjaman&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="2270.38,-838.8 2044.58,-838.8 1964.16,-810 2350.8,-810 2270.38,-838.8"/>
+<text text-anchor="middle" x="2157.48" y="-820.12" font-family="Courier New" font-size="12.00" fill="white">&quot;tidak &#160;memenuhi syarat pengajuan peninjaman&quot;</text>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;id_36dcd32b_85d8_4dce_992a_63803b442118 -->
+<g id="id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8" class="edge">
+<title>true_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;id_36dcd32b_85d8_4dce_992a_63803b442118:n</title>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2157.48,-891.75C2157.48,-889.55 2157.48,-864.35 2157.48,-849.38"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2160.28,-849.4 2157.48,-841.4 2154.68,-849.4 2160.28,-849.4"/>
+</a>
+</g>
+</g>
+<!-- id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216#If" class="node">
+<title>id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216#If"><a xlink:title="penghasilan &lt; 5000000">
+<polygon fill="#ffd166" stroke="#8f6400" stroke-width="0.5" points="1257.48,-842.4 1156.32,-824.4 1257.48,-806.4 1358.64,-824.4 1257.48,-842.4"/>
+<text text-anchor="middle" x="1257.48" y="-820.12" font-family="Courier New" font-size="12.00">penghasilan &lt; 5000000</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_8a81cd63_12df_48b5_bf68_0b830105fcd2" class="edge">
+<title>false_dummy_up_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216:n</title>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_8a81cd63_12df_48b5_bf68_0b830105fcd2"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1257.48,-891.76C1257.48,-889.76 1257.48,-867.18 1257.48,-853.26"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1260.28,-853.4 1257.48,-845.4 1254.68,-853.4 1260.28,-853.4"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="node46" class="node">
+<title>true_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="2157.48" cy="-149.4" rx="0" ry="0"/>
+</g>
+<!-- id_36dcd32b_85d8_4dce_992a_63803b442118&#45;&gt;true_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_36dcd32b_85d8_4dce_992a_63803b442118@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8" class="edge">
+<title>id_36dcd32b_85d8_4dce_992a_63803b442118:s&#45;&gt;true_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7:n</title>
+<g id="a_id_36dcd32b_85d8_4dce_992a_63803b442118@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2157.48,-810.4C2157.48,-810.4 2157.48,-149.4 2157.48,-149.4"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="node17" class="node">
+<title>true_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1617.48" cy="-824.4" rx="0" ry="0"/>
+</g>
+<!-- id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;true_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c" class="edge">
+<title>id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216:e&#45;&gt;true_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1358.48,-824.4C1358.48,-824.4 1613.45,-824.4 1617.43,-824.4"/>
+</a>
+</g>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="1370.48" y="-827.65" font-family="Courier New" font-size="10.00" fill="forestgreen">true</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="node18" class="node">
+<title>false_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="537.48" cy="-824.4" rx="0" ry="0"/>
+</g>
+<!-- id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;false_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230" class="edge">
+<title>id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216:w&#45;&gt;false_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1156.48,-824.4C1156.48,-824.4 547.11,-824.4 537.59,-824.4"/>
+</a>
+</g>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="1141.48" y="-827.65" font-family="Courier New" font-size="10.00" fill="red">false</text>
+</a>
+</g>
+</g>
+<!-- id_19a8cefd_6963_4d80_8a4b_8c688f651a52 -->
+<g id="id_19a8cefd_6963_4d80_8a4b_8c688f651a52#Output" class="node">
+<title>id_19a8cefd_6963_4d80_8a4b_8c688f651a52</title>
+<g id="a_id_19a8cefd_6963_4d80_8a4b_8c688f651a52#Output"><a xlink:title="&quot;pinjaman disetujui maximal Rp 10.000.000&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="1723.44,-771.3 1511.52,-771.3 1436.04,-742.5 1798.92,-742.5 1723.44,-771.3"/>
+<text text-anchor="middle" x="1617.48" y="-752.62" font-family="Courier New" font-size="12.00" fill="white">&quot;pinjaman disetujui maximal Rp 10.000.000&quot;</text>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;id_19a8cefd_6963_4d80_8a4b_8c688f651a52 -->
+<g id="id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c" class="edge">
+<title>true_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;id_19a8cefd_6963_4d80_8a4b_8c688f651a52:n</title>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1617.48,-824.25C1617.48,-822.05 1617.48,-796.85 1617.48,-781.88"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1620.28,-781.9 1617.48,-773.9 1614.68,-781.9 1620.28,-781.9"/>
+</a>
+</g>
+</g>
+<!-- id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_d5df5b13_91e9_4188_8391_a448ff1c5a68#If" class="node">
+<title>id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68#If"><a xlink:title="penghasilan &gt;10000000">
+<polygon fill="#ffd166" stroke="#8f6400" stroke-width="0.5" points="537.48,-774.9 436.32,-756.9 537.48,-738.9 638.64,-756.9 537.48,-774.9"/>
+<text text-anchor="middle" x="537.48" y="-752.62" font-family="Courier New" font-size="12.00">penghasilan &gt;10000000</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230" class="edge">
+<title>false_dummy_up_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;id_d5df5b13_91e9_4188_8391_a448ff1c5a68:n</title>
+<g id="a_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M537.48,-824.26C537.48,-822.26 537.48,-799.68 537.48,-785.76"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="540.28,-785.9 537.48,-777.9 534.68,-785.9 540.28,-785.9"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="node28" class="node">
+<title>true_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1617.48" cy="-554.4" rx="0" ry="0"/>
+</g>
+<!-- id_19a8cefd_6963_4d80_8a4b_8c688f651a52&#45;&gt;true_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_19a8cefd_6963_4d80_8a4b_8c688f651a52@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c" class="edge">
+<title>id_19a8cefd_6963_4d80_8a4b_8c688f651a52:s&#45;&gt;true_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216:n</title>
+<g id="a_id_19a8cefd_6963_4d80_8a4b_8c688f651a52@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1617.48,-742.9C1617.48,-742.9 1617.48,-554.4 1617.48,-554.4"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="node21" class="node">
+<title>true_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="897.48" cy="-756.9" rx="0" ry="0"/>
+</g>
+<!-- id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;true_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_7efe8659_a563_4405_8940_30ae0824f1fc" class="edge">
+<title>id_d5df5b13_91e9_4188_8391_a448ff1c5a68:e&#45;&gt;true_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_7efe8659_a563_4405_8940_30ae0824f1fc"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M638.48,-756.9C638.48,-756.9 893.45,-756.9 897.43,-756.9"/>
+</a>
+</g>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_7efe8659_a563_4405_8940_30ae0824f1fc&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="650.48" y="-760.15" font-family="Courier New" font-size="10.00" fill="forestgreen">true</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="node22" class="node">
+<title>false_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="177.48" cy="-756.9" rx="0" ry="0"/>
+</g>
+<!-- id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;false_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4" class="edge">
+<title>id_d5df5b13_91e9_4188_8391_a448ff1c5a68:w&#45;&gt;false_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M436.48,-756.9C436.48,-756.9 181.51,-756.9 177.53,-756.9"/>
+</a>
+</g>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="421.48" y="-760.15" font-family="Courier New" font-size="10.00" fill="red">false</text>
+</a>
+</g>
+</g>
+<!-- id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2 -->
+<g id="id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2#Output" class="node">
+<title>id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2</title>
+<g id="a_id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2#Output"><a xlink:title="&quot;pinjaman distujui maksimal Rp 10.000.000&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="1003.44,-703.8 791.52,-703.8 716.04,-675 1078.92,-675 1003.44,-703.8"/>
+<text text-anchor="middle" x="897.48" y="-685.12" font-family="Courier New" font-size="12.00" fill="white">&quot;pinjaman distujui maksimal Rp 10.000.000&quot;</text>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2 -->
+<g id="id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_7efe8659_a563_4405_8940_30ae0824f1fc" class="edge">
+<title>true_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2:n</title>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_7efe8659_a563_4405_8940_30ae0824f1fc"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M897.48,-756.75C897.48,-754.55 897.48,-729.35 897.48,-714.38"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="900.28,-714.4 897.48,-706.4 894.68,-714.4 900.28,-714.4"/>
+</a>
+</g>
+</g>
+<!-- id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff -->
+<g id="id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff#Output" class="node">
+<title>id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff</title>
+<g id="a_id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff#Output"><a xlink:title="&quot;pinjaman disetujui maksimal Rp 25.000.000">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="281.13,-703.8 73.83,-703.8 0,-675 354.96,-675 281.13,-703.8"/>
+<text text-anchor="middle" x="177.48" y="-685.12" font-family="Courier New" font-size="12.00" fill="white">&quot;pinjaman disetujui maksimal Rp 25.000.000</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff -->
+<g id="id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4" class="edge">
+<title>false_dummy_up_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff:n</title>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M177.48,-756.75C177.48,-754.55 177.48,-729.35 177.48,-714.38"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="180.28,-714.4 177.48,-706.4 174.68,-714.4 180.28,-714.4"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="node25" class="node">
+<title>true_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="897.48" cy="-621.9" rx="0" ry="0"/>
+</g>
+<!-- id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2&#45;&gt;true_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2@id_7efe8659_a563_4405_8940_30ae0824f1fc" class="edge">
+<title>id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2:s&#45;&gt;true_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68:n</title>
+<g id="a_id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2@id_7efe8659_a563_4405_8940_30ae0824f1fc"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M897.48,-675.4C897.48,-675.4 897.48,-621.9 897.48,-621.9"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="node26" class="node">
+<title>false_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="177.48" cy="-621.9" rx="0" ry="0"/>
+</g>
+<!-- id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff&#45;&gt;false_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4" class="edge">
+<title>id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff:s&#45;&gt;false_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68:n</title>
+<g id="a_id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M177.48,-675.4C177.48,-675.4 177.48,-621.9 177.48,-621.9"/>
+</a>
+</g>
+</g>
+<!-- end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68#IfEnd" class="node flowrun&#45;not&#45;selectable">
+<title>end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<g id="a_end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68#IfEnd"><a xlink:title=" ">
+<ellipse fill="#ffd166" stroke="#8f6400" stroke-width="0.5" cx="537.48" cy="-621.9" rx="7.2" ry="7.2"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2@id_7efe8659_a563_4405_8940_30ae0824f1fc" class="edge">
+<title>true_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<g id="a_id_3b7a0fbb_a924_480b_ad2f_b89244fac0c2@id_7efe8659_a563_4405_8940_30ae0824f1fc"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M897.41,-621.9C892.63,-621.9 627.34,-621.9 555.34,-621.9"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="555.56,-619.1 547.56,-621.9 555.56,-624.7 555.56,-619.1"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68 -->
+<g id="id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4" class="edge">
+<title>false_dummy_down_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68</title>
+<g id="a_id_4a2a2a01_0399_4bdd_81a2_03a74158b9ff@id_ca53747d_4f31_4b0f_b11d_5f4fc41c50d4"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M177.55,-621.9C182.33,-621.9 447.62,-621.9 519.62,-621.9"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="519.4,-624.7 527.4,-621.9 519.4,-619.1 519.4,-624.7"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="node29" class="node">
+<title>false_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="537.48" cy="-554.4" rx="0" ry="0"/>
+</g>
+<!-- end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68&#45;&gt;false_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230" class="edge">
+<title>end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68:s&#45;&gt;false_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216:n</title>
+<g id="a_end_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M537.48,-614.9C537.48,-614.9 537.48,-554.4 537.48,-554.4"/>
+</a>
+</g>
+</g>
+<!-- end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216#IfEnd" class="node flowrun&#45;not&#45;selectable">
+<title>end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<g id="a_end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216#IfEnd"><a xlink:title=" ">
+<ellipse fill="#ffd166" stroke="#8f6400" stroke-width="0.5" cx="1257.48" cy="-554.4" rx="7.2" ry="7.2"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_19a8cefd_6963_4d80_8a4b_8c688f651a52@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c" class="edge">
+<title>true_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<g id="a_id_19a8cefd_6963_4d80_8a4b_8c688f651a52@id_d3f2ecc5_5e7a_44d0_854f_2e5f5373671c"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1617.41,-554.4C1612.63,-554.4 1347.34,-554.4 1275.34,-554.4"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1275.56,-551.6 1267.56,-554.4 1275.56,-557.2 1275.56,-551.6"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216 -->
+<g id="id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230" class="edge">
+<title>false_dummy_down_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216</title>
+<g id="a_id_d5df5b13_91e9_4188_8391_a448ff1c5a68@id_8a5da146_4d49_4c0a_b4c7_9fdad55ed230"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M537.61,-554.4C547.64,-554.4 1129.82,-554.4 1239.7,-554.4"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1239.46,-557.2 1247.46,-554.4 1239.46,-551.6 1239.46,-557.2"/>
+</a>
+</g>
+</g>
+<!-- id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73#If" class="node">
+<title>id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73#If"><a xlink:title="usia &lt;30">
+<polygon fill="#ffd166" stroke="#8f6400" stroke-width="0.5" points="1257.48,-504.9 1207.8,-486.9 1257.48,-468.9 1307.16,-486.9 1257.48,-504.9"/>
+<text text-anchor="middle" x="1257.48" y="-482.63" font-family="Courier New" font-size="12.00">usia &lt;30</text>
+</a>
+</g>
+</g>
+<!-- end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216&#45;&gt;id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a81cd63_12df_48b5_bf68_0b830105fcd2" class="edge">
+<title>end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216:s&#45;&gt;id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73:n</title>
+<g id="a_end_id_b36fcbd1_dbfe_4501_8cae_7ff69ce99216@id_8a81cd63_12df_48b5_bf68_0b830105fcd2"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1257.48,-547.4C1257.48,-547.4 1257.48,-528.21 1257.48,-515.62"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1260.28,-515.9 1257.48,-507.9 1254.68,-515.9 1260.28,-515.9"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="node32" class="node">
+<title>true_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1437.48" cy="-486.9" rx="0" ry="0"/>
+</g>
+<!-- id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;true_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f" class="edge">
+<title>id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73:e&#45;&gt;true_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1307.48,-486.9C1307.48,-486.9 1433.45,-486.9 1437.39,-486.9"/>
+</a>
+</g>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="1319.48" y="-490.15" font-family="Courier New" font-size="10.00" fill="forestgreen">true</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="node33" class="node">
+<title>false_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="897.48" cy="-486.9" rx="0" ry="0"/>
+</g>
+<!-- id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;false_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99" class="edge">
+<title>id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73:w&#45;&gt;false_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1207.48,-486.9C1207.48,-486.9 902.3,-486.9 897.54,-486.9"/>
+</a>
+</g>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="1192.48" y="-490.15" font-family="Courier New" font-size="10.00" fill="red">false</text>
+</a>
+</g>
+</g>
+<!-- id_af084772_e316_482b_82af_761eb9b5f0df -->
+<g id="id_af084772_e316_482b_82af_761eb9b5f0df#Output" class="node">
+<title>id_af084772_e316_482b_82af_761eb9b5f0df</title>
+<g id="a_id_af084772_e316_482b_82af_761eb9b5f0df#Output"><a xlink:title="&quot;tenor maksimal 5 tahun&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="1501.82,-433.8 1373.14,-433.8 1327.32,-405 1547.64,-405 1501.82,-433.8"/>
+<text text-anchor="middle" x="1437.48" y="-415.13" font-family="Courier New" font-size="12.00" fill="white">&quot;tenor maksimal 5 tahun&quot;</text>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;id_af084772_e316_482b_82af_761eb9b5f0df -->
+<g id="id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f" class="edge">
+<title>true_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;id_af084772_e316_482b_82af_761eb9b5f0df:n</title>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1437.48,-486.75C1437.48,-484.55 1437.48,-459.35 1437.48,-444.38"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1440.28,-444.4 1437.48,-436.4 1434.68,-444.4 1440.28,-444.4"/>
+</a>
+</g>
+</g>
+<!-- id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_5c11cf9d_fbbb_420b_9c9a_25af403ea544#If" class="node">
+<title>id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544#If"><a xlink:title="usia &gt;50">
+<polygon fill="#ffd166" stroke="#8f6400" stroke-width="0.5" points="897.48,-437.4 847.8,-419.4 897.48,-401.4 947.16,-419.4 897.48,-437.4"/>
+<text text-anchor="middle" x="897.48" y="-415.13" font-family="Courier New" font-size="12.00">usia &gt;50</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99" class="edge">
+<title>false_dummy_up_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;id_5c11cf9d_fbbb_420b_9c9a_25af403ea544:n</title>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M897.48,-486.76C897.48,-484.76 897.48,-462.18 897.48,-448.26"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="900.28,-448.4 897.48,-440.4 894.68,-448.4 900.28,-448.4"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="node43" class="node">
+<title>true_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1437.48" cy="-216.9" rx="0" ry="0"/>
+</g>
+<!-- id_af084772_e316_482b_82af_761eb9b5f0df&#45;&gt;true_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="id_af084772_e316_482b_82af_761eb9b5f0df@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f" class="edge">
+<title>id_af084772_e316_482b_82af_761eb9b5f0df:s&#45;&gt;true_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73:n</title>
+<g id="a_id_af084772_e316_482b_82af_761eb9b5f0df@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1437.48,-405.4C1437.48,-405.4 1437.48,-216.9 1437.48,-216.9"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="node36" class="node">
+<title>true_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1077.48" cy="-419.4" rx="0" ry="0"/>
+</g>
+<!-- id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;true_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_deca65eb_489b_4602_9aa2_7bbff1d61a48" class="edge">
+<title>id_5c11cf9d_fbbb_420b_9c9a_25af403ea544:e&#45;&gt;true_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_deca65eb_489b_4602_9aa2_7bbff1d61a48"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M947.48,-419.4C947.48,-419.4 1073.45,-419.4 1077.39,-419.4"/>
+</a>
+</g>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_deca65eb_489b_4602_9aa2_7bbff1d61a48&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="959.48" y="-422.65" font-family="Courier New" font-size="10.00" fill="forestgreen">true</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="node37" class="node">
+<title>false_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="717.48" cy="-419.4" rx="0" ry="0"/>
+</g>
+<!-- id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;false_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_739b7370_3f22_4e00_8f40_5bbc671002e6" class="edge">
+<title>id_5c11cf9d_fbbb_420b_9c9a_25af403ea544:w&#45;&gt;false_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_739b7370_3f22_4e00_8f40_5bbc671002e6"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M847.48,-419.4C847.48,-419.4 721.51,-419.4 717.57,-419.4"/>
+</a>
+</g>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_739b7370_3f22_4e00_8f40_5bbc671002e6&#45;taillabel"><a xlink:title=" ">
+<text text-anchor="middle" x="832.48" y="-422.65" font-family="Courier New" font-size="10.00" fill="red">false</text>
+</a>
+</g>
+</g>
+<!-- id_e67f480f_83f3_493d_9811_41e6891c2d54 -->
+<g id="id_e67f480f_83f3_493d_9811_41e6891c2d54#Output" class="node">
+<title>id_e67f480f_83f3_493d_9811_41e6891c2d54</title>
+<g id="a_id_e67f480f_83f3_493d_9811_41e6891c2d54#Output"><a xlink:title="&quot;tenor maksimal 1 tahun&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="1141.82,-366.3 1013.14,-366.3 967.32,-337.5 1187.64,-337.5 1141.82,-366.3"/>
+<text text-anchor="middle" x="1077.48" y="-347.63" font-family="Courier New" font-size="12.00" fill="white">&quot;tenor maksimal 1 tahun&quot;</text>
+</a>
+</g>
+</g>
+<!-- true_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;id_e67f480f_83f3_493d_9811_41e6891c2d54 -->
+<g id="id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_deca65eb_489b_4602_9aa2_7bbff1d61a48" class="edge">
+<title>true_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;id_e67f480f_83f3_493d_9811_41e6891c2d54:n</title>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_deca65eb_489b_4602_9aa2_7bbff1d61a48"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1077.48,-419.25C1077.48,-417.05 1077.48,-391.85 1077.48,-376.88"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1080.28,-376.9 1077.48,-368.9 1074.68,-376.9 1080.28,-376.9"/>
+</a>
+</g>
+</g>
+<!-- id_ded67116_9260_46c6_b85b_8478288cf1b6 -->
+<g id="id_ded67116_9260_46c6_b85b_8478288cf1b6#Output" class="node">
+<title>id_ded67116_9260_46c6_b85b_8478288cf1b6</title>
+<g id="a_id_ded67116_9260_46c6_b85b_8478288cf1b6#Output"><a xlink:title="&quot;tenor maksimal 3 t&quot;">
+<polygon fill="#015692" stroke="#002a3a" stroke-width="0.5" points="772.56,-366.3 662.4,-366.3 623.16,-337.5 811.8,-337.5 772.56,-366.3"/>
+<text text-anchor="middle" x="717.48" y="-347.63" font-family="Courier New" font-size="12.00" fill="white">&quot;tenor maksimal 3 t&quot;</text>
+</a>
+</g>
+</g>
+<!-- false_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;id_ded67116_9260_46c6_b85b_8478288cf1b6 -->
+<g id="id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_739b7370_3f22_4e00_8f40_5bbc671002e6" class="edge">
+<title>false_dummy_up_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;id_ded67116_9260_46c6_b85b_8478288cf1b6:n</title>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_739b7370_3f22_4e00_8f40_5bbc671002e6"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M717.48,-419.25C717.48,-417.05 717.48,-391.85 717.48,-376.88"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="720.28,-376.9 717.48,-368.9 714.68,-376.9 720.28,-376.9"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="node40" class="node">
+<title>true_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1077.48" cy="-284.4" rx="0" ry="0"/>
+</g>
+<!-- id_e67f480f_83f3_493d_9811_41e6891c2d54&#45;&gt;true_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_e67f480f_83f3_493d_9811_41e6891c2d54@id_deca65eb_489b_4602_9aa2_7bbff1d61a48" class="edge">
+<title>id_e67f480f_83f3_493d_9811_41e6891c2d54:s&#45;&gt;true_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544:n</title>
+<g id="a_id_e67f480f_83f3_493d_9811_41e6891c2d54@id_deca65eb_489b_4602_9aa2_7bbff1d61a48"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1077.48,-337.9C1077.48,-337.9 1077.48,-284.4 1077.48,-284.4"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="node41" class="node">
+<title>false_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="717.48" cy="-284.4" rx="0" ry="0"/>
+</g>
+<!-- id_ded67116_9260_46c6_b85b_8478288cf1b6&#45;&gt;false_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_ded67116_9260_46c6_b85b_8478288cf1b6@id_739b7370_3f22_4e00_8f40_5bbc671002e6" class="edge">
+<title>id_ded67116_9260_46c6_b85b_8478288cf1b6:s&#45;&gt;false_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544:n</title>
+<g id="a_id_ded67116_9260_46c6_b85b_8478288cf1b6@id_739b7370_3f22_4e00_8f40_5bbc671002e6"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M717.48,-337.9C717.48,-337.9 717.48,-284.4 717.48,-284.4"/>
+</a>
+</g>
+</g>
+<!-- end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544#IfEnd" class="node flowrun&#45;not&#45;selectable">
+<title>end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<g id="a_end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544#IfEnd"><a xlink:title=" ">
+<ellipse fill="#ffd166" stroke="#8f6400" stroke-width="0.5" cx="897.48" cy="-284.4" rx="7.2" ry="7.2"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_e67f480f_83f3_493d_9811_41e6891c2d54@id_deca65eb_489b_4602_9aa2_7bbff1d61a48" class="edge">
+<title>true_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<g id="a_id_e67f480f_83f3_493d_9811_41e6891c2d54@id_deca65eb_489b_4602_9aa2_7bbff1d61a48"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1077.35,-284.4C1072.98,-284.4 960.02,-284.4 915.39,-284.4"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="915.54,-281.6 907.54,-284.4 915.54,-287.2 915.54,-281.6"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544 -->
+<g id="id_ded67116_9260_46c6_b85b_8478288cf1b6@id_739b7370_3f22_4e00_8f40_5bbc671002e6" class="edge">
+<title>false_dummy_down_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544</title>
+<g id="a_id_ded67116_9260_46c6_b85b_8478288cf1b6@id_739b7370_3f22_4e00_8f40_5bbc671002e6"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M717.61,-284.4C721.98,-284.4 834.94,-284.4 879.57,-284.4"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="879.42,-287.2 887.42,-284.4 879.42,-281.6 879.42,-287.2"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="node44" class="node">
+<title>false_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="897.48" cy="-216.9" rx="0" ry="0"/>
+</g>
+<!-- end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544&#45;&gt;false_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99" class="edge">
+<title>end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544:s&#45;&gt;false_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73:n</title>
+<g id="a_end_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M897.48,-277.4C897.48,-277.4 897.48,-216.9 897.48,-216.9"/>
+</a>
+</g>
+</g>
+<!-- end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73#IfEnd" class="node flowrun&#45;not&#45;selectable">
+<title>end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<g id="a_end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73#IfEnd"><a xlink:title=" ">
+<ellipse fill="#ffd166" stroke="#8f6400" stroke-width="0.5" cx="1257.48" cy="-216.9" rx="7.2" ry="7.2"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="id_af084772_e316_482b_82af_761eb9b5f0df@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f" class="edge">
+<title>true_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<g id="a_id_af084772_e316_482b_82af_761eb9b5f0df@id_c5fcf98f_9e16_4c21_ad72_5de68bf3869f"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1437.35,-216.9C1432.98,-216.9 1320.02,-216.9 1275.39,-216.9"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1275.54,-214.1 1267.54,-216.9 1275.54,-219.7 1275.54,-214.1"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73 -->
+<g id="id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99" class="edge">
+<title>false_dummy_down_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73</title>
+<g id="a_id_5c11cf9d_fbbb_420b_9c9a_25af403ea544@id_30a760ce_68ab_4f92_a0f5_5e3077ba6f99"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M897.55,-216.9C902.33,-216.9 1167.62,-216.9 1239.62,-216.9"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1239.4,-219.7 1247.4,-216.9 1239.4,-214.1 1239.4,-219.7"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="node47" class="node">
+<title>false_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1257.48" cy="-149.4" rx="0" ry="0"/>
+</g>
+<!-- end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73&#45;&gt;false_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_8a81cd63_12df_48b5_bf68_0b830105fcd2" class="edge">
+<title>end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73:s&#45;&gt;false_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7:n</title>
+<g id="a_end_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_8a81cd63_12df_48b5_bf68_0b830105fcd2"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1257.48,-209.9C1257.48,-209.9 1257.48,-149.4 1257.48,-149.4"/>
+</a>
+</g>
+</g>
+<!-- end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7#IfEnd" class="node flowrun&#45;not&#45;selectable">
+<title>end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<g id="a_end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7#IfEnd"><a xlink:title=" ">
+<ellipse fill="#ffd166" stroke="#8f6400" stroke-width="0.5" cx="1887.48" cy="-149.4" rx="7.2" ry="7.2"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_36dcd32b_85d8_4dce_992a_63803b442118@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8" class="edge">
+<title>true_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<g id="a_id_36dcd32b_85d8_4dce_992a_63803b442118@id_0ad3d5a3_1b11_4527_b2a1_a936cbcd95d8"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2157.43,-149.4C2153.94,-149.4 1965.54,-149.4 1905.59,-149.4"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1905.59,-146.6 1897.59,-149.4 1905.59,-152.2 1905.59,-146.6"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7 -->
+<g id="id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_8a81cd63_12df_48b5_bf68_0b830105fcd2" class="edge">
+<title>false_dummy_down_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7</title>
+<g id="a_id_3bb0a22f_2322_409d_b4d1_c86b84d1cf73@id_8a81cd63_12df_48b5_bf68_0b830105fcd2"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1257.59,-149.4C1266.31,-149.4 1768.48,-149.4 1869.78,-149.4"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="1869.51,-152.2 1877.51,-149.4 1869.51,-146.6 1869.51,-152.2"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="node50" class="node">
+<title>false_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<ellipse fill="black" stroke="black" stroke-width="0.5" cx="1887.48" cy="-81.9" rx="0" ry="0"/>
+</g>
+<!-- end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7&#45;&gt;false_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_93d840ae_bb40_41a2_8db3_3560c93cb658" class="edge">
+<title>end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7:s&#45;&gt;false_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845:n</title>
+<g id="a_end_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_93d840ae_bb40_41a2_8db3_3560c93cb658"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1887.48,-142.4C1887.48,-142.4 1887.48,-81.9 1887.48,-81.9"/>
+</a>
+</g>
+</g>
+<!-- end_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="end_id_1e1f7d15_16f3_4765_9926_2dda9c549845#IfEnd" class="node flowrun&#45;not&#45;selectable">
+<title>end_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<g id="a_end_id_1e1f7d15_16f3_4765_9926_2dda9c549845#IfEnd"><a xlink:title=" ">
+<ellipse fill="#ffd166" stroke="#8f6400" stroke-width="0.5" cx="2427.48" cy="-81.9" rx="7.2" ry="7.2"/>
+</a>
+</g>
+</g>
+<!-- true_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;end_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_3b08640d_2958_40dc_863c_a951a9637fb9@id_d51de938_4bc3_4f88_a3e4_71b441429118" class="edge">
+<title>true_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;end_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<g id="a_id_3b08640d_2958_40dc_863c_a951a9637fb9@id_d51de938_4bc3_4f88_a3e4_71b441429118"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2697.43,-81.9C2693.94,-81.9 2505.54,-81.9 2445.59,-81.9"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2445.59,-79.1 2437.59,-81.9 2445.59,-84.7 2445.59,-79.1"/>
+</a>
+</g>
+</g>
+<!-- false_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;end_id_1e1f7d15_16f3_4765_9926_2dda9c549845 -->
+<g id="id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_93d840ae_bb40_41a2_8db3_3560c93cb658" class="edge">
+<title>false_dummy_down_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;end_id_1e1f7d15_16f3_4765_9926_2dda9c549845</title>
+<g id="a_id_0d0c7e98_9098_4baf_a0e7_f5d7c024a8c7@id_93d840ae_bb40_41a2_8db3_3560c93cb658"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M1887.58,-81.9C1894.97,-81.9 2316.66,-81.9 2409.52,-81.9"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2409.36,-84.7 2417.36,-81.9 2409.36,-79.1 2409.36,-84.7"/>
+</a>
+</g>
+</g>
+<!-- id_2493092a_6a7e_452a_80c3_3807aa2354c2 -->
+<g id="id_2493092a_6a7e_452a_80c3_3807aa2354c2#Return" class="node">
+<title>id_2493092a_6a7e_452a_80c3_3807aa2354c2</title>
+<g id="a_id_2493092a_6a7e_452a_80c3_3807aa2354c2#Return"><a xlink:title="End">
+<ellipse fill="#8de4ff" stroke="#00799e" stroke-width="0.5" cx="2427.48" cy="-14.4" rx="36" ry="14.4"/>
+<text text-anchor="middle" x="2427.48" y="-10.12" font-family="Courier New" font-size="12.00" fill="#982b13">End</text>
+</a>
+</g>
+</g>
+<!-- end_id_1e1f7d15_16f3_4765_9926_2dda9c549845&#45;&gt;id_2493092a_6a7e_452a_80c3_3807aa2354c2 -->
+<g id="end_id_1e1f7d15_16f3_4765_9926_2dda9c549845@fun&#45;main" class="edge">
+<title>end_id_1e1f7d15_16f3_4765_9926_2dda9c549845:s&#45;&gt;id_2493092a_6a7e_452a_80c3_3807aa2354c2:n</title>
+<g id="a_end_id_1e1f7d15_16f3_4765_9926_2dda9c549845@fun&#45;main"><a xlink:title=" ">
+<path fill="none" stroke="#0a1931" stroke-width="2" d="M2427.48,-74.9C2427.48,-74.9 2427.48,-52.92 2427.48,-39.18"/>
+<polygon fill="#0a1931" stroke="#0a1931" stroke-width="2" points="2430.28,-39.4 2427.48,-31.4 2424.68,-39.4 2430.28,-39.4"/>
+</a>
+</g>
+</g>
+</g>
+</svg>
